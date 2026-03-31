@@ -1,0 +1,98 @@
+/* 1. Le parent (La Grille) */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0;
+  justify-content: center;
+}
+
+/* 2. L'enfant (La Carte individuelle) */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centre horizontalement les enfants directs */
+  text-align: center;
+  background-color: white;
+  margin: 15px;
+  border-radius: 24px; /* Coins encore plus arrondis pour le côté moderne */
+  box-shadow: 0 15px 35px rgba(216, 27, 96, 0.08);
+  flex-basis: 300px;
+  flex-grow: 1;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: none;
+}
+
+.card:hover {
+  transform: translateY(-12px); /* Soulèvement un peu plus marqué */
+  box-shadow: 0 30px 60px rgba(216, 27, 96, 0.18);
+}
+
+/* 3. Style des images (Produits et Projets) */
+.img-poster {
+  width: 100%;
+  height: 250px;
+  object-fit: cover; /* Recadrage intelligent sans déformer */
+  display: block;
+  margin: 0;
+}
+
+/* 4. Le contenu textuel (Centrage et Espacement) */
+.card-content {
+  padding: 35px 25px; /* Plus d'espace vertical pour aérer */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centre tout le texte au milieu de la carte */
+  justify-content: center;
+}
+
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 26px;
+  color: #D81B60; /* Fuchsia Startup */
+  margin: 0 0 12px 0;
+  letter-spacing: 1px;
+}
+
+/* Modification de la couleur du paragraphe : Adieu le violet ! */
+.card p {
+  margin: 0;
+  color: #AD1457; /* Fuchsia sombre, plus harmonieux */
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* 5. La carte sociale (Compacte et Centrée) */
+.card-social {
+  flex-basis: 100%;
+  max-width: 550px; /* Taille optimale pour ne pas être trop massive */
+  margin: 50px auto; /* Gros espace avec ce qui précède */
+  padding: 40px !important;
+  min-height: auto;
+  border: 1px solid rgba(216, 27, 96, 0.1); /* Bordure très fine pour le style */
+}
+
+/* On cache l'image si jamais elle est présente par erreur dans cette carte */
+.card-social .img-poster {
+  display: none;
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+  margin-top: 20px;
+}
+
+.social-icon {
+  font-size: 45px; /* Icônes bien visibles */
+  color: #D81B60;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  color: #880E4F;
+  transform: scale(1.2);
+}

@@ -1,0 +1,15 @@
+.img-circle {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin: 20px auto;
+  }
+
+  .img-poster {
+  width: 200px;
+  border-radius: 8px;
+  margin: 20px auto;
+  display: block;
+}

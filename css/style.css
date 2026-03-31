@@ -1,0 +1,49 @@
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/banner.css");
+
+body {
+  background-color: #FCE4EC;
+  color: #880E4F;
+  font-family: 'Montserrat', sans-serif; /* Nouvelle police */
+  line-height: 1.6;
+  text-align: center;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #D81B60; 
+}
+footer {
+  background-color: #FCE4EC; /* Même rose que le fond pour la continuité */
+  padding: 60px 0;
+  border-top: 1px solid rgba(216, 27, 96, 0.1);
+}
+
+footer p {
+  font-size: 14px;
+  opacity: 0.6;
+  margin-top: 20px;
+}
+/* Espace et couleur pour les titres h2 de section */
+h2 {
+  font-family: 'Poppins', sans-serif; /* Nouvelle police ! */
+  font-weight: 900;     /* Le plus "gonflé" possible */
+  font-size: 40px;      /* Taille "pro" */
+  color: #D81B60;       /* Ton fuchsia */
+  margin-top: 60px;
+  margin-bottom: 30px;
+  letter-spacing: -1px; /* Resserre les lettres pour le côté "bulle" */
+}
+
+/* La ligne horizontale séparatrice <hr> */
+hr {
+  border: 0;
+  border-top: 1px solid rgba(216, 27, 96, 0.2); /* Ligne fine fuchsia */
+  margin: 50px auto;
+  max-width: 600px; /* Plus courte pour faire plus pro */
+}
+
